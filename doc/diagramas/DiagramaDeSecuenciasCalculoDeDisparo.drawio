@@ -16,7 +16,7 @@
         <mxCell id="-hNm0g0QPyvqhy0GDnXo-9" parent="-hNm0g0QPyvqhy0GDnXo-8" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
           <mxGeometry height="2040" width="10" x="5" y="80" as="geometry" />
         </mxCell>
-        <mxCell id="-hNm0g0QPyvqhy0GDnXo-11" edge="1" parent="1" source="-hNm0g0QPyvqhy0GDnXo-9" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;defaultLabelBackgroundColor=page;" target="-hNm0g0QPyvqhy0GDnXo-10" value="disparar()">
+        <mxCell id="-hNm0g0QPyvqhy0GDnXo-11" edge="1" parent="1" source="-hNm0g0QPyvqhy0GDnXo-9" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;defaultLabelBackgroundColor=page;" target="-hNm0g0QPyvqhy0GDnXo-10" value="disparar(t)">
           <mxGeometry relative="1" y="5" as="geometry">
             <mxPoint as="offset" />
             <Array as="points">
@@ -52,7 +52,7 @@
             <mxPoint x="160" y="1425" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="-hNm0g0QPyvqhy0GDnXo-16" edge="1" parent="1" source="-hNm0g0QPyvqhy0GDnXo-10" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;defaultLabelBackgroundColor=page;" target="-hNm0g0QPyvqhy0GDnXo-15" value="estaSensibilizado()">
+        <mxCell id="-hNm0g0QPyvqhy0GDnXo-16" edge="1" parent="1" source="-hNm0g0QPyvqhy0GDnXo-10" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;defaultLabelBackgroundColor=page;" target="-hNm0g0QPyvqhy0GDnXo-15" value="estaSensibilizado(t)">
           <mxGeometry relative="1" as="geometry">
             <mxPoint as="offset" />
             <Array as="points">
@@ -370,7 +370,7 @@
         <mxCell id="-hNm0g0QPyvqhy0GDnXo-75" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" value="" vertex="1">
           <mxGeometry height="70" width="1643" x="-53" y="1590" as="geometry" />
         </mxCell>
-        <mxCell id="rW4yockVO5dN9G0JtuWX-6" edge="1" parent="1" source="-hNm0g0QPyvqhy0GDnXo-15" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=10;defaultLabelBackgroundColor=page;" target="rW4yockVO5dN9G0JtuWX-5" value="esTemporal()">
+        <mxCell id="rW4yockVO5dN9G0JtuWX-6" edge="1" parent="1" source="-hNm0g0QPyvqhy0GDnXo-15" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=sequenceEdgeStyle;libavoidRouting=0;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=10;defaultLabelBackgroundColor=page;" target="rW4yockVO5dN9G0JtuWX-5" value="esTemporal(t)">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="580" y="-280" />
